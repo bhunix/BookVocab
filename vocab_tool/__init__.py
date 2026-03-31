@@ -1,0 +1,2 @@
+"""Vocabulary extraction tool package."""
+
